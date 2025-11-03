@@ -1,0 +1,8 @@
+fastapi==0.110.1
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+ultralytics==8.3.220
+opencv-python-headless==4.12.0.88
+pytesseract==0.3.13
+numpy==1.26.4
+Pillow==10.3.0
